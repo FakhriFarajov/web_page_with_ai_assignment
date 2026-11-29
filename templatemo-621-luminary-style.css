@@ -610,7 +610,13 @@ html.reveal-enabled .reveal-d4 { transition-delay: 0.32s; }
 }
 .project-detail-description { max-width: 720px; }
 .project-detail-tools-title { margin-top: 40px; }
-.project-detail-contact { margin-top: 64px; }
+.project-detail-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 64px;
+}
 
 /* ── Portfolio home ── */
 .portfolio-hero h1 { font-size: clamp(3.4rem, 8vw, 7rem); }
@@ -1071,7 +1077,7 @@ html.reveal-enabled .reveal-d4 { transition-delay: 0.32s; }
   .feature.reverse { direction: ltr; }
   .feature-visual { height: 260px; }
   .portfolio-about { grid-template-columns: 1fr; gap: 36px; }
-  .portfolio-project-grid { grid-template-columns: 1fr; max-width: 560px; }
+  .portfolio-project-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .projects-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .pricing-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
   .testimonials-grid { grid-template-columns: 1fr; max-width: 520px; margin: 48px auto 0; }
@@ -1103,6 +1109,13 @@ html.reveal-enabled .reveal-d4 { transition-delay: 0.32s; }
   .hero-metrics { flex-direction: column; gap: 28px; }
   .hero-ctas { flex-direction: column; align-items: center; }
   .btn-primary, .btn-secondary { width: 100%; max-width: 280px; text-align: center; }
+  .project-detail-contact { flex-direction: column; align-items: center; }
+  .project-detail-contact .btn-primary,
+  .project-detail-contact .btn-secondary {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 280px;
+  }
   .section { padding: 80px 0; }
   .portfolio-hero { min-height: 90svh; }
   .portfolio-project-card > img { height: 240px; }
