@@ -114,10 +114,7 @@ contactForm.addEventListener('submit', event => {
     contactForm.reportValidity();
     return;
   }
-  contactStatus.textContent = 'Thank you. Your message has been sent.';
-  contactForm.reset();
-  contactInputs.forEach(input => delete input.dataset.touched);
-  updateContactValidation();
+  contactStatus.textContent = 'Your details are valid. This static demo does not send messages.';
 });
 
 function updateContactValidation() {
