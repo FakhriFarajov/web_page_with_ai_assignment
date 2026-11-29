@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shah Marketplace — Fakhri Farajov</title>
+<script>
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('reveal-enabled');
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="templatemo-621-luminary-style.css">
+</head>
+<body>
+<svg class="grain" width="100%" height="100%" aria-hidden="true">
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="100%" height="100%" filter="url(#n)"/>
+</svg>
+<div class="atmosphere"></div>
+<main class="main">
+  <section class="section project-detail-section">
+    <article class="project-detail reveal">
+      <a class="project-detail-back" href="index.html#projects">&larr; Back to projects</a>
+      <p class="section-tag">Project 02 &mdash; Multi-platform E-commerce</p>
+      <h1 class="section-title"><strong>Shah Marketplace</strong></h1>
+      <img class="project-detail-image" src="images/shah.png" alt="ShahStore ecommerce product page" loading="lazy" decoding="async">
+      <p class="section-body project-detail-description">
+        Shah Marketplace is a multi-platform e-commerce system with dedicated buyer,
+        seller, and admin experiences. Buyers can browse and filter products, save
+        favorites, shop by cart, and complete purchases. Successful orders trigger an
+        emailed receipt for the buyer and a purchase notification for the seller.
+        Sellers can publish products, manage inventory, and update order statuses after
+        admin verification. The admin dashboard manages users, products, orders,
+        warehouses, seller verification, category-specific product attributes, and
+        marketplace analytics. Registration includes email confirmation, with JWT
+        authentication and role-based authorization across the platform.
+      </p>
+      <h2 class="section-title project-detail-tools-title">Technologies <strong>&amp; tools</strong></h2>
+      <div class="project-stack" aria-label="Technologies and tools used">
+        <span>React</span><span>TypeScript</span><span>ASP.NET Core</span><span>MySQL</span>
+        <span>Docker</span><span>MinIO</span><span>JWT</span>
+      </div>
+      <div class="project-detail-contact">
+        <a href="https://lnkd.in/p/dBk9EYhH" class="btn-secondary" target="_blank" rel="noopener noreferrer">Read the LinkedIn post</a>
+        <a href="index.html#contact" class="btn-primary">Contact Me</a>
+      </div>
+    </article>
+  </section>
+</main>
+<script src="project-description.js"></script>
+</body>
+</html>
